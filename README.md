@@ -1,43 +1,57 @@
 <!-- Header -->
 <p align="center">
- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=PASIN%20AMONPROMPUKDEE&fontSize=38&fontColor=E6F1FF&fontAlignY=38&desc=AI-Driven%20Full-Stack%20Developer%20and%20Data%20Solution%20Engineer&descAlignY=58&descAlign=50&descSize=18&animation=fadeIn" width="100%"/>
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F766E,100:4338CA&height=210&section=header&text=PASIN%20AMONPROMPUKDEE&fontSize=38&fontColor=E6F1FF&fontAlignY=38&desc=AI-Driven%20Developer%20and%20Data%20Solution%20Engineer&descAlignY=58&descAlign=50&descSize=18&animation=fadeIn" width="100%"/>
 
-<table border="0" width="100%">
-  <tr>
-    <td width="68%" valign="middle">
-      <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=17&duration=2600&pause=900&color=64FFDA&center=false&vCenter=true&width=560&height=140&lines=const+engineer+%3D+%7B;++name%3A+%27Aum+%E2%80%94+Pasin+Amonprompukdee%27%2C;++age%3A+27%2C;++role%3A+%27Full-Stack+%2B+Data+Solution+Engineer%27%2C;++stack%3A+%5B%27Next.js%27%2C+%27Supabase%27%2C+%27BigQuery%27%5D%2C;++mission%3A+%27Turn+manual+ops+into+AI-driven+systems%27%2C;%7D%3B" alt="typing intro" />
-      <br/><br/>
-      <p>
-        <img src="https://img.shields.io/badge/Nickname-Aum-64FFDA?style=flat-square&labelColor=0D1117"/>
-        <img src="https://img.shields.io/badge/Location-Thailand-64FFDA?style=flat-square&labelColor=0D1117"/>
-        <img src="https://img.shields.io/badge/Focus-AI%20Orchestration%20%7C%20Cloud%20Data%20%7C%20BI-64FFDA?style=flat-square&labelColor=0D1117"/>
-      </p>
-      <p><i>"I specialize in building production-ready web applications, managing modern cloud databases, and developing data-driven executive dashboards using AI orchestration."</i></p>
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="./Asset/profile.jpg" width="220" height="220" style="border-radius: 50%; border: 3px solid #64FFDA;" alt="Pasin Amonprompukdee" />
-    </td>
-  </tr>
-</table>
+</p>
+
+<img align="right" src="./Asset/profile.jpg" width="160" alt="Pasin Amonprompukdee" />
+
+### Hi, I'm Aum 👋
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=2800&pause=1000&color=64FFDA&width=470&height=35&lines=AI+Orchestration;AI-Driven+Developer;Data+Solution+Engineer" alt="AI-driven developer, data solution engineer and AI orchestration" />
+
+**AI-driven developer & data solution engineer based in Thailand**
+
+I use AI orchestration to build production-ready web applications, cloud data systems and executive dashboards, turning manual operations into intelligent systems.
+
+`AI Orchestration` · `Cloud Data` · `Business Intelligence`
+
+<br clear="right" />
 
 <p align="center">
-  <a href="#experience">Experience</a> ·
-  <a href="#stack">Tech Stack</a> ·
-  <a href="#badges">Badges</a> ·
-  <a href="#certificates">Certificates</a> ·
-  <a href="#projects">Projects</a> ·
-  <a href="#stats">GitHub Stats</a> ·
-  <a href="#journey">Career Journey</a>
+ <a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-0F766E?style=for-the-badge" alt="Projects" /></a>
+ <a href="#experience"><img src="https://img.shields.io/badge/EXPERIENCE-1E40AF?style=for-the-badge" alt="Experience" /></a>
+ <a href="#stack"><img src="https://img.shields.io/badge/TECH_STACK-4338CA?style=for-the-badge" alt="Tech Stack" /></a>
+</p>
+<p align="center">
+ <a href="#badges">Badges</a> ·
+ <a href="#certificates">Certificates</a> ·
+ <a href="#stats">GitHub Stats</a> ·
+ <a href="#journey">Career Journey</a>
 </p>
 
 <br/>
+
+## <a id="projects"></a>🚀 Featured Projects
+
+<sub>เลือกโปรเจกต์เพื่อเลื่อนไปดูรายละเอียดและภาพระบบด้านล่าง</sub>
+
+| # | Project | What it does | Core Stack |
+|---|---------|---------------|-------------|
+| 01 | [PHANVADEE Executive BI Platform](#proj-bi) | Cleanses & visualizes company-wide sales data into live executive dashboards | React 19 · BigQuery · Looker Studio |
+| 02 | [Make a Deal](#proj-deal) | SaaS storefront with PromptPay QR checkout & automated slip verification | Next.js 14 · NextAuth.js · GAS |
+| 03 | [GoCost](#proj-cost) | RBAC expense & budget-control system with full audit trail | React · Supabase · PostgreSQL |
+| 04 | [GoStock+](#proj-stock) | Inventory audits with real-time variance analysis | React 18 · Zustand · Supabase |
+| 05 | [Plan Trip](#proj-trip) | Field-sales route planning with GPS check-in & OSRM routing | React · Vercel Serverless · Google Drive API |
+| 06 | [GoScore](#proj-score) | Real-time competition scoring & live leaderboard | Google Apps Script · Sheets API |
+| 07 | [The Rabbit Hole Salon POS](#proj-salon) | Salon POS for services and products, with customer, stock, expense, receipt and reporting workflows | Google Sheets · Google Drive |
 
 ## <a id="experience"></a>💼 Experience
 
 <table border="0" width="100%">
 <tr><td>
 
-**AI-Driven Full-Stack Developer & Data Solution Engineer**
+**AI-Driven developer & Data Solution Engineer**
 `PHANVADEE CO., LTD. (บริษัท พันธ์วาดี จำกัด)` — *Jul 2024 – Present*
 
 <img src="https://img.shields.io/badge/Solo%20Engineer-End--to--End%20Ownership-2ea44f?style=flat-square"/> <img src="https://img.shields.io/badge/IT%20%2B%20Data%20%2B%20Software-Full%20Stack%20Coverage-2ea44f?style=flat-square"/>
@@ -80,41 +94,39 @@ Transitioned from an operational role into leading the company's full digital tr
 
 <br/>
 
+## 🎓 Education
+
+**ปริญญาตรี · สาขาเทคโนโลยีดิจิทัลและนวัตกรรม**
+
+คณะศิลปศาสตร์และวิทยาศาสตร์ · มหาวิทยาลัยเอเชียอาคเนย์
+
 ## <a id="stack"></a>🛠️ Tech Stack
 
-<p align="center">
-  <b>Frontend & Deployment</b><br/>
-  <img src="https://img.shields.io/badge/Next.js%2014-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React%2018%2F19-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<p>
+ <img src="https://skillicons.dev/icons?i=nextjs,react,vite,tailwind,vercel,github,supabase,postgres,mongodb&theme=dark" alt="Next.js, React, Vite, Tailwind CSS, Vercel, GitHub, Supabase, PostgreSQL and MongoDB" />
+<br/>
+<img src="https://img.shields.io/badge/BigQuery-0F172A?style=for-the-badge&logo=googlebigquery&logoColor=4285F4" alt="BigQuery" />
+<img src="https://img.shields.io/badge/Looker_Studio-0F172A?style=for-the-badge&logo=looker&logoColor=4285F4" alt="Looker Studio" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/Google_AppSheet_Logo.svg" height="28" alt="AppSheet logo" />
+ <img src="https://img.shields.io/badge/AppSheet-0F172A?style=for-the-badge&logo=googleappsheet&logoColor=4285F4" alt="AppSheet" />
+<img src="https://img.shields.io/badge/Apps_Script-0F172A?style=for-the-badge&logo=googleappsscript&logoColor=4285F4" alt="Google Apps Script" />
 </p>
 
-<p align="center">
-  <b>Databases & Backend</b><br/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NextAuth.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-</p>
+| Area | Tools and focus |
+| --- | --- |
+| Frontend & deployment | Next.js 14 · React 18/19 · Vite · Tailwind CSS · Vercel · GitHub |
+| Databases & backend | Supabase · PostgreSQL · BigQuery · MongoDB · NextAuth.js |
+| Data analytics & BI | Looker Studio · Data cleansing · Executive dashboards |
+| Low-code & AI automation | AppSheet · Google Apps Script · Prompt engineering · LLM integration |
 
-<p align="center">
-  <b>Data Analytics & BI</b><br/>
-  <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Data%20Cleansing-F2A900?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Executive%20Dashboards-8250DF?style=for-the-badge"/>
-</p>
+## 🤖 AI Toolkit
 
-<p align="center">
-  <b>Low-Code & AI Automation</b><br/>
-  <img src="https://img.shields.io/badge/AppSheet-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-64FFDA?style=for-the-badge&labelColor=0D1117"/>
-  <img src="https://img.shields.io/badge/LLM%20Integration-64FFDA?style=for-the-badge&labelColor=0D1117"/>
-</p>
+Tools I use for AI-assisted work
+
+| Antigravity | GPT | Claude |
+| :---: | :---: | :---: |
+| <img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/antigravity-color.svg" width="56" alt="Antigravity" /> | <picture><source media="(prefers-color-scheme: dark)" srcset="https://unpkg.com/@lobehub/icons-static-png@2.13.0/dark/openai.png" /><img src="https://unpkg.com/@lobehub/icons-static-png@2.13.0/light/openai.png" width="56" alt="GPT" /></picture> | <img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg" width="56" alt="Claude" /> |
+
 
 <br/>
 
@@ -134,20 +146,11 @@ Transitioned from an operational role into leading the company's full digital tr
 
 <br/>
 
-## <a id="projects"></a>🚀 Featured Projects
 
-<sub>เลือกโปรเจกต์เพื่อเลื่อนไปดูรายละเอียดและภาพระบบด้านล่าง</sub>
-
-| # | Project | What it does | Core Stack |
-|---|---------|---------------|-------------|
-| 01 | [PHANVADEE Executive BI Platform](#proj-bi) | Cleanses & visualizes company-wide sales data into live executive dashboards | React 19 · BigQuery · Looker Studio |
-| 02 | [Make a Deal](#proj-deal) | SaaS storefront with PromptPay QR checkout & automated slip verification | Next.js 14 · NextAuth.js · GAS |
-| 03 | [GoCost](#proj-cost) | RBAC expense & budget-control system with full audit trail | React · Supabase · PostgreSQL |
-| 04 | [GoStock+](#proj-stock) | Inventory audits with real-time variance analysis | React 18 · Zustand · Supabase |
-| 05 | [Plan Trip](#proj-trip) | Field-sales route planning with GPS check-in & OSRM routing | React · Vercel Serverless · Google Drive API |
-| 06 | [GoScore](#proj-score) | Real-time competition scoring & live leaderboard | Google Apps Script · Sheets API |
 
 <br/>
+
+## Project Showcase
 
 ### <a id="proj-bi"></a>📊 01 · PHANVADEE Executive BI & Analytics Platform
 <img src="https://img.shields.io/badge/Status-Production-2ea44f?style=flat-square"/> <img src="https://img.shields.io/badge/Access-Internal%20Enterprise%20System-6e40c9?style=flat-square"/>
@@ -224,14 +227,23 @@ Transitioned from an operational role into leading the company's full digital tr
 **Impact:** แทนที่บัตรให้คะแนนกระดาษทั้งหมด พร้อมวิเคราะห์ผลแบบ Pivot Table และประกาศผู้ชนะแบบไม่มีดีเลย์
 
 <sub>Google Apps Script · Google Sheets API · HTML5 · CSS3</sub>
+---
+
+### <a id="proj-salon"></a> 💇 07 · The Rabbit Hole Salon POS — Point of Sale
+
+<img src="./Asset/showcase-07-salon-pos.png" width="100%" alt="The Rabbit Hole Salon POS" style="border-radius: 10px; border: 1px solid #30363d;" />
+
+**ระบบขายหน้าร้านสำหรับซาลอน** — เลือกบริการและสินค้า พร้อมจัดการลูกค้า สต็อก ค่าใช้จ่าย ใบเสร็จ และรายงาน รวมถึงตัวเลือกการชำระเงิน
+
+<sub>Google Sheets · Google Drive</sub>
 
 <br/>
 
 ## <a id="stats"></a>📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=kadorin19940-web&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Pasin's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kadorin19940-web&layout=compact&theme=dark&hide_border=true" alt="Most Used Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kadorin19940-web&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Pasin's GitHub Stats" height="165" />
+  <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kadorin19940-web&layout=compact&theme=dark&hide_border=true" alt="Most Used Languages" height="165" /> -->
 </div>
 
 <div align="center">
